@@ -1,0 +1,16 @@
+student_id,gender,study_hours,attendance,previous_score,final_score
+1,Female,2.0,78,62,65
+2,Male,3.5,85,70,74
+3,Female,5.0,92,80,88
+4,Male,1.5,65,55,57
+5,Female,4.0,90,76,83
+6,Male,2.5,72,60,64
+7,Female,6.0,96,88,94
+8,Male,3.0,80,68,71
+9,Female,1.0,60,50,52
+10,Male,5.5,94,84,91
+11,Female,3.0,82,69,73
+12,Male,4.5,88,78,85
+13,Female,2.5,75,63,67
+14,Male,6.5,98,91,96
+15,Female,4.5,89,77,84
